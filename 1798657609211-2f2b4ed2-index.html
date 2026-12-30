@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oluchi Okoroafor — Data Analyst, Lagos</title>
+<meta name="description" content="Oluchi Okoroafor is a data analyst in Lagos, Nigeria. Accounting and finance background, Power BI and Excel dashboards, and one deep project: an analysis of 5,268 airplane crash records.">
+<meta name="author" content="Oluchi Okoroafor">
+<meta property="og:title" content="Oluchi Okoroafor — Data Analyst">
+<meta property="og:description" content="Accounting and finance background, trained in data analytics. A full walkthrough of a Power BI analysis of 5,268 airplane crash records.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FCFCFA">
+<meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."><meta name="agent:endpoint" content="https://folio.tryaxon.site/.well-known/search?q={query}"><meta name="agent:method" content="GET"><meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101B2D'/%3E%3Cpath d='M14 46V18h8l20 28V18h8v28h-8L22 18v28z' fill='%23FCFCFA'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="masthead-name" href="#top">Oluchi Okoroafor</a>
+    <nav class="masthead-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#project">Project</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="hero-role">Data Analyst — Lagos, Nigeria</p>
+      <h1>Oluchi<br>Okoroafor</h1>
+      <p class="hero-lede">I turn messy datasets into clear dashboards — cleaning the data first, finding the story in it, then building the report that makes it readable in a minute.</p>
+      <p class="hero-links">
+        <a href="mailto:okoroaforoluchi32@gmail.com">okoroaforoluchi32@gmail.com</a>
+        <a href="https://www.linkedin.com/in/oluchiokoroafor96" target="_blank" rel="noopener">linkedin.com/in/oluchiokoroafor96</a>
+      </p>
+      <p class="hero-now">Currently Financial Advisor at Heirs Insurance Group, Lagos.</p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <div class="about-body">
+        <p>I came into analytics through accounting and finance. I hold an HND in Accounting from the Ogun State Institute of Technology and an OND in Banking and Finance, and I completed formal data analyst training at Quantum Analytics NG in December 2025, working in Excel and Google Sheets on data cleaning, validation and dashboards.</p>
+        <p>I'm currently a Financial Advisor at Heirs Insurance Group, and I build dashboards in Excel and Power BI. The part I care about is the unglamorous one: getting the data clean and trustworthy before anything gets charted, then turning it into something a decision-maker can read without a walkthrough.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECT ============ -->
+  <section class="section" id="project">
+    <div class="wrap">
+
+      <div class="section-head">
+        <h2>Project</h2>
+        <p class="section-sub">One project, taken end to end: from 5,268 raw records to a single-page Power BI report and the findings underneath it.</p>
+      </div>
+
+      <h3 class="project-title">Airplane Crashes and Fatalities Analysis</h3>
+      <p class="project-dek">Which operators, aircraft types and locations account for the most crashes and fatalities — and is the fatality rate improving over time?</p>
+
+      <dl class="project-meta">
+        <div>
+          <dt>Tool</dt>
+          <dd>Microsoft Power BI Desktop (Power Query, DAX)</dd>
+        </div>
+        <div>
+          <dt>Dataset</dt>
+          <dd>5,268 crash records, 16 fields each</dd>
+        </div>
+        <div>
+          <dt>Period covered</dt>
+          <dd>17 Sep 1908 — 8 Jun 2009</dd>
+        </div>
+        <div>
+          <dt>Report</dt>
+          <dd>16 visuals, 4 DAX measures, 4 slicers</dd>
+        </div>
+      </dl>
+
+      <blockquote class="question">
+        <p class="question-label">The question</p>
+        <p>Which operators, aircraft types and locations account for the most crashes and fatalities, and is the fatality rate improving over time?</p>
+      </blockquote>
+
+      <div class="sub">The dataset</div>
+      <div class="body-text">
+        <p>The data is 5,268 individual aviation crash records spanning 17 September 1908 to 8 June 2009, with 16 fields per record: Date, Time, Location, Country, Operator, Flight #, Route, Type, Registration, cn/In, Aboard, Fatalities, Ground, Summary, Time Bucket and index. It covers 2,469 distinct operators and 2,408 aircraft types, so most operators appear only a handful of times — which shapes how the charts have to be read.</p>
+      </div>
+
+      <ul class="kpis">
+        <li>
+          <span class="kpi-value">5,268</span>
+          <span class="kpi-label">Total crashes</span>
+        </li>
+        <li>
+          <span class="kpi-value">105,479</span>
+          <span class="kpi-label">Total fatalities</span>
+        </li>
+        <li>
+          <span class="kpi-value">144,551</span>
+          <span class="kpi-label">People aboard</span>
+        </li>
+        <li>
+          <span class="kpi-value">20.0</span>
+          <span class="kpi-label">Average fatalities per crash</span>
+        </li>
+        <li>
+          <span class="kpi-value">73.0%</span>
+          <span class="kpi-label">Overall fatality rate (fatalities ÷ aboard)</span>
+        </li>
+      </ul>
+      <p class="kpi-note">Every card is driven off the same table, so the numbers recalculate as the slicers move.</p>
+
+      <div class="sub">What I built</div>
+      <div class="build-two">
+        <div>
+          <h4 class="build-head">The report</h4>
+          <p>A single-page interactive Power BI report with 16 visuals: five KPI cards, four slicers and seven charts. The slicers — Operator, Year, Location and Time Bucket — cross-filter the whole page, so a reader can start at a decade, narrow to one operator, and see the fatality rate for that slice without leaving the page.</p>
+        </div>
+        <div>
+          <h4 class="build-head">The measures</h4>
+          <p>Four DAX measures written by me, all built on the same table so that every card and chart responds to the same filters. The fatality rate uses <code>DIVIDE</code> with a zero fallback rather than a plain division, so rows with no recorded passengers return 0 instead of an error.</p>
+        </div>
+      </div>
+
+      <div class="sub">The seven charts</div>
+      <ul class="chart-list">
+        <li><span>Fatality rate by operator</span><span class="type">Clustered bar</span></li>
+        <li><span>Fatality rate by year</span><span class="type">Line</span></li>
+        <li><span>Crashes by location</span><span class="type">Bar</span></li>
+        <li><span>Fatalities by aircraft type</span><span class="type">Clustered bar</span></li>
+        <li><span>Route by operator</span><span class="type">Filled map</span></li>
+        <li><span>Crashes by time bucket</span><span class="type">Pie</span></li>
+        <li><span>Fatality rate by operator, second cut</span><span class="type">Clustered bar</span></li>
+      </ul>
+
+      <pre class="code"><code><span class="m">Total Fatalities</span>  = SUM(Airplane_Crashes_and_Fatalities[Fatalities])
+<span class="m">Total Crashes</span>     = COUNTROWS(Airplane_Crashes_and_Fatalities)
+<span class="m">Average Fatalities</span> = AVERAGE(Airplane_Crashes_and_Fatalities[Fatalities])
+<span class="m">Fatality Rate</span>     = DIVIDE(SUM(Airplane_Crashes_and_Fatalities[Fatalities]), SUM(Airplane_Crashes_and_Fatalities[Aboard]), 0)</code></pre>
+
+      <!-- ---------- FINDINGS ---------- -->
+      <div class="sub">What I found</div>
+
+      <figure class="chart">
+        <div class="chart-scroll">
+          <svg viewBox="0 0 800 340" role="img" aria-labelledby="rateTitle rateDesc" preserveAspectRatio="xMidYMid meet">
+            <title id="rateTitle">Fatality rate by decade, 1940s to 2000s</title>
+            <desc id="rateDesc">Line chart of the overall fatality rate per decade: 83.2 percent in the 1940s, 78.6 in the 1950s, 79.0 in the 1960s, 75.0 in the 1970s, 67.8 in the 1980s, 65.5 in the 1990s and 69.0 in the 2000s.</desc>
+
+            <text class="panel-title" x="0" y="24">Fatality rate by decade</text>
+            <text class="panel-title" x="0" y="44" style="font-weight:400;font-size:13px;fill:#5E6C80">Fatalities as a share of people aboard</text>
+
+            <g class="grid" aria-hidden="true">
+              <line x1="58" y1="78" x2="772" y2="78"></line>
+              <line x1="58" y1="118.4" x2="772" y2="118.4"></line>
+              <line x1="58" y1="158.8" x2="772" y2="158.8"></line>
+              <line x1="58" y1="199.2" x2="772" y2="199.2"></line>
+              <line x1="58" y1="239.6" x2="772" y2="239.6"></line>
+              <line x1="58" y1="280" x2="772" y2="280"></line>
+            </g>
+
+            <g class="axis-label" aria-hidden="true">
+              <text x="44" y="82" text-anchor="end">85%</text>
+              <text x="44" y="122.4" text-anchor="end">80%</text>
+              <text x="44" y="162.8" text-anchor="end">75%</text>
+              <text x="44" y="203.2" text-anchor="end">70%</text>
+              <text x="44" y="243.6" text-anchor="end">65%</text>
+              <text x="44" y="284" text-anchor="end">60%</text>
+            </g>
+
+            <path class="rate-line" d="M109 92.5 L211 129.7 L313 126.5 L415 158.8 L517 217.0 L619 235.6 L721 207.3"></path>
+
+            <g class="rate-dot">
+              <circle cx="109" cy="92.5" r="4.5"></circle>
+              <circle cx="211" cy="129.7" r="4.5"></circle>
+              <circle cx="313" cy="126.5" r="4.5"></circle>
+              <circle cx="415" cy="158.8" r="4.5"></circle>
+              <circle cx="517" cy="217.0" r="4.5"></circle>
+              <circle cx="619" cy="235.6" r="4.5"></circle>
+              <circle cx="721" cy="207.3" r="4.5"></circle>
+            </g>
+
+            <g class="rate-label" aria-hidden="true">
+              <text x="109" y="76.5" text-anchor="middle">83.2%</text>
+              <text x="211" y="113.7" text-anchor="middle">78.6%</text>
+              <text x="313" y="110.5" text-anchor="middle">79.0%</text>
+              <text x="415" y="142.8" text-anchor="middle">75.0%</text>
+              <text x="517" y="201.0" text-anchor="middle">67.8%</text>
+              <text x="619" y="219.6" text-anchor="middle">65.5%</text>
+              <text x="721" y="191.3" text-anchor="middle">69.0%</text>
+            </g>
+
+            <g class="x-label" aria-hidden="true">
+              <text x="109" y="306" text-anchor="middle">1940s</text>
+              <text x="211" y="306" text-anchor="middle">1950s</text>
+              <text x="313" y="306" text-anchor="middle">1960s</text>
+              <text x="415" y="306" text-anchor="middle">1970s</text>
+              <text x="517" y="306" text-anchor="middle">1980s</text>
+              <text x="619" y="306" text-anchor="middle">1990s</text>
+              <text x="721" y="306" text-anchor="middle">2000s</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption>The fatality rate trends down across the decades: 83.2% in the 1940s, 78.6% in the 1950s, 79.0% in the 1960s, 75.0% in the 1970s, 67.8% in the 1980s and a low of 65.5% in the 1990s. It ticks back to 69.0% in the 2000s — a bucket that stops in June 2009, so it covers less than a full decade.</figcaption>
+      </figure>
+
+      <figure class="chart">
+        <div class="chart-scroll">
+          <svg viewBox="0 0 800 300" role="img" aria-labelledby="crashTitle crashDesc" preserveAspectRatio="xMidYMid meet">
+            <title id="crashTitle">Crashes by decade, 1940s to 2000s</title>
+            <desc id="crashDesc">Bar chart of crash counts per decade: 510 in the 1940s, 596 in the 1950s, 721 in the 1960s, 837 in the 1970s, 717 in the 1980s, 775 in the 1990s and 583 in the 2000s. The 1970s is the peak.</desc>
+
+            <text class="panel-title" x="0" y="24">Crashes by decade</text>
+            <text class="panel-title" x="0" y="44" style="font-weight:400;font-size:13px;fill:#5E6C80">Records per decade, 1970s peak</text>
+
+            <g class="grid" aria-hidden="true">
+              <line x1="58" y1="70" x2="772" y2="70"></line>
+              <line x1="58" y1="129.3" x2="772" y2="129.3"></line>
+              <line x1="58" y1="188.7" x2="772" y2="188.7"></line>
+              <line x1="58" y1="248" x2="772" y2="248"></line>
+            </g>
+
+            <g class="axis-label" aria-hidden="true">
+              <text x="44" y="74" text-anchor="end">900</text>
+              <text x="44" y="133.3" text-anchor="end">600</text>
+              <text x="44" y="192.7" text-anchor="end">300</text>
+              <text x="44" y="252" text-anchor="end">0</text>
+            </g>
+
+            <g class="bars" aria-hidden="true">
+              <rect x="83" y="147.1" width="52" height="100.9"></rect>
+              <rect x="185" y="130.1" width="52" height="117.9"></rect>
+              <rect x="287" y="105.4" width="52" height="142.6"></rect>
+              <rect x="389" y="82.5" width="52" height="165.5" style="fill:#0C6E6A"></rect>
+              <rect x="491" y="106.2" width="52" height="141.8"></rect>
+              <rect x="593" y="94.7" width="52" height="153.3"></rect>
+              <rect x="695" y="132.7" width="52" height="115.3"></rect>
+            </g>
+
+            <g class="bar-label" aria-hidden="true">
+              <text x="109" y="139.1" text-anchor="middle">510</text>
+              <text x="211" y="122.1" text-anchor="middle">596</text>
+              <text x="313" y="97.4" text-anchor="middle">721</text>
+              <text x="415" y="74.5" text-anchor="middle" class="strong">837</text>
+              <text x="517" y="98.2" text-anchor="middle">717</text>
+              <text x="619" y="86.7" text-anchor="middle">775</text>
+              <text x="721" y="124.7" text-anchor="middle">583</text>
+            </g>
+
+            <g class="x-label" aria-hidden="true">
+              <text x="109" y="274" text-anchor="middle">1940s</text>
+              <text x="211" y="274" text-anchor="middle">1950s</text>
+              <text x="313" y="274" text-anchor="middle">1960s</text>
+              <text x="415" y="274" text-anchor="middle">1970s</text>
+              <text x="517" y="274" text-anchor="middle">1980s</text>
+              <text x="619" y="274" text-anchor="middle">1990s</text>
+              <text x="721" y="274" text-anchor="middle">2000s</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption>Crashes got more frequent through the 1970s — 510 in the 1940s up to a peak of 837 — then declined. Fatalities follow the same shape: 8,011 in the 1940s, peaking at 21,126 in the 1970s, and down to 11,042 in the 2000s.</figcaption>
+      </figure>
+
+      <div class="callout">
+        <p class="callout-figure">1972</p>
+        <p class="callout-text">The worst year on record in this dataset: 104 crashes and 2,937 fatalities in twelve months. That is about 14% of all the fatalities recorded in the 1970s, which totalled 21,126 across the decade.</p>
+      </div>
+
+      <div class="findings-two">
+
+        <div class="finding">
+          <h4>Most crashes by operator</h4>
+          <p>Aeroflot and the US Air Force alone account for 355 of the 5,268 crashes.</p>
+          <ul class="bars">
+            <li>
+              <div class="bar-head"><span>Aeroflot</span><span class="num">179</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:100%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>US Air Force</span><span class="num">176</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:98.3%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Air France</span><span class="num">70</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:39.1%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Deutsche Lufthansa</span><span class="num">65</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:36.3%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Air Taxi</span><span class="num">48</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:26.8%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>China National Aviation Corporation</span><span class="num">44</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:24.6%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>United Air Lines</span><span class="num">44</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:24.6%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>US Army Air Forces</span><span class="num">43</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:24.0%"></span></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="finding">
+          <h4>Most crashes by location</h4>
+          <p>Moscow and Sao Paulo lead, with the Atlantic Ocean third — the geography is city-level, not country-level.</p>
+          <ul class="bars">
+            <li>
+              <div class="bar-head"><span>Moscow</span><span class="num">15</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:100%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Sao Paulo</span><span class="num">15</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:100%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Atlantic Ocean</span><span class="num">14</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:93.3%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Rio de Janeiro</span><span class="num">14</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:93.3%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Manila</span><span class="num">13</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:86.7%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Bogota</span><span class="num">13</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:86.7%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>Anchorage</span><span class="num">13</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:86.7%"></span></span>
+            </li>
+            <li>
+              <div class="bar-head"><span>New York</span><span class="num">13</span></div>
+              <span class="bar-track"><span class="bar-fill" style="--w:86.7%"></span></span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="finding finding--stacked">
+        <h4>Fatalities by aircraft type</h4>
+        <p>The Douglas DC-3 is in a class of its own — 4,793 fatalities, more than four times the next type on the list.</p>
+        <ul class="bars">
+          <li>
+            <div class="bar-head"><span>Douglas DC-3</span><span class="num">4,793</span></div>
+            <span class="bar-track"><span class="bar-fill" style="--w:100%"></span></span>
+          </li>
+          <li>
+            <div class="bar-head"><span>Antonov AN-26</span><span class="num">1,081</span></div>
+            <span class="bar-track"><span class="bar-fill" style="--w:22.6%"></span></span>
+          </li>
+          <li>
+            <div class="bar-head"><span>Douglas DC-6B</span><span class="num">1,055</span></div>
+            <span class="bar-track"><span class="bar-fill" style="--w:22.0%"></span></span>
+          </li>
+          <li>
+            <div class="bar-head"><span>Douglas C-47</span><span class="num">1,046</span></div>
+            <span class="bar-track"><span class="bar-fill" style="--w:21.8%"></span></span>
+          </li>
+          <li>
+            <div class="bar-head"><span>McDonnell Douglas DC-9-32</span><span class="num">951</span></div>
+            <span class="bar-track"><span class="bar-fill" style="--w:19.8%"></span></span>
+          </li>
+          <li>
+            <div class="bar-head"><span>Douglas DC-4</span><span class="num">930</span></div>
+            <span class="bar-track"><span class="bar-fill" style="--w:19.4%"></span></span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="finding finding--stacked">
+        <h4>The five deadliest single crashes</h4>
+        <p>Counted as one event each, these are the highest-fatality crashes in the 5,268 records.</p>
+        <div class="table-wrap">
+          <table class="data-table data-table--wide">
+            <caption class="sr-only">The five deadliest single crashes in the dataset, with date, description and fatality count</caption>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col">Crash</th>
+                <th scope="col">Fatalities</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="date">27 Mar 1977</td>
+                <td>Tenerife — Pan Am and KLM Boeing 747s collided on the runway</td>
+                <td class="num">583</td>
+              </tr>
+              <tr>
+                <td class="date">12 Aug 1985</td>
+                <td>Japan Air Lines, near Mt. Osutaka, Japan</td>
+                <td class="num">520</td>
+              </tr>
+              <tr>
+                <td class="date">12 Nov 1996</td>
+                <td>Saudi Arabian and Kazakhstan Airlines, near Charkhidadri, India</td>
+                <td class="num">349</td>
+              </tr>
+              <tr>
+                <td class="date">3 Mar 1974</td>
+                <td>Turkish Airlines, near Ermenonville, France</td>
+                <td class="num">346</td>
+              </tr>
+              <tr>
+                <td class="date">23 Jun 1985</td>
+                <td>Air India, over the Atlantic</td>
+                <td class="num">329</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Tenerife alone accounts for 583 of the 21,126 fatalities recorded in the 1970s.</p>
+      </div>
+
+      <!-- ---------- DATA QUALITY ---------- -->
+      <div class="sub">Data quality</div>
+      <p class="body-text">None of the findings above mean much until the data underneath them is checked. Four problems surfaced in the cleaning stage — each one changes how a chart should be read, so each one is flagged in the report rather than hidden.</p>
+
+      <ul class="quality">
+        <li>
+          <p class="q-figure">606 rows</p>
+          <p class="q-body">The Country column holds a US state, not a country — Alaska 173, California 138, Texas 51, New York 51, Ohio 50, and so on. The field mixes country and state level, so any country ranking undercounts the United States and overstates the states that appear on their own.</p>
+        </li>
+        <li>
+          <p class="q-figure">10 rows</p>
+          <p class="q-body">More fatalities than people aboard — El Al, Air France and Bristow Helicopters among them. The dataset records Aboard as 0 on those rows, so the fatality rate can't be computed for them. They need flagging rather than averaging into the total.</p>
+        </li>
+        <li>
+          <p class="q-figure">2,231 of 5,268 — 42%</p>
+          <p class="q-body">Time Bucket is "Unknown". Time-of-day analysis is unreliable on nearly half the records, which makes the time-bucket pie a caveat rather than a finding. Better to say so than to present it as a pattern.</p>
+        </li>
+        <li>
+          <p class="q-figure q-figure--text">Operator names</p>
+          <p class="q-body">Military and civil operators are mixed together — "Military - U.S. Air Force" sits alongside "Aeroflot" — and naming is inconsistent across records. Operator comparisons need a cleanup step before they mean anything.</p>
+        </li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div>
+          <h3 class="col-head">Data</h3>
+          <ul class="skill-list">
+            <li>Data cleaning</li>
+            <li>Data validation</li>
+            <li>Exploratory analysis</li>
+            <li>Trend analysis</li>
+            <li>Dashboard design</li>
+            <li>KPI reporting</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="col-head">Tools</h3>
+          <ul class="skill-list">
+            <li>Microsoft Power BI</li>
+            <li>Microsoft Excel</li>
+            <li>Google Sheets</li>
+            <li>Microsoft Word</li>
+            <li>PowerPoint</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="col-head">Finance</h3>
+          <ul class="skill-list">
+            <li>Financial analysis</li>
+            <li>Financial modelling</li>
+            <li>Valuation</li>
+            <li>Market research</li>
+            <li>Accounting principles</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Experience &amp; Education</h2>
+      </div>
+
+      <div class="two-col">
+
+        <div>
+          <h3 class="col-head">Experience</h3>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Financial Advisor</span>
+              <span class="entry-date">Dec 2025 — present</span>
+            </div>
+            <p class="entry-org">Heirs Insurance Group</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Vice President</span>
+              <span class="entry-date">Jul 2024 — Oct 2024</span>
+            </div>
+            <p class="entry-org">NYSC Community Development Service</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Customer Success Associate</span>
+              <span class="entry-date">Jul 2023 — Oct 2023</span>
+            </div>
+            <p class="entry-org">Berylspring Limited</p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="col-head">Education</h3>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">HND, Accounting</span>
+              <span class="entry-date">Sep 2022</span>
+            </div>
+            <p class="entry-org">Ogun State Institute of Technology</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">OND, Banking and Finance</span>
+              <span class="entry-date">Aug 2019</span>
+            </div>
+            <p class="entry-org">Ogun State Institute of Technology</p>
+          </div>
+
+          <h3 class="col-head" style="margin-top:36px">Training</h3>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Data Analyst Training</span>
+              <span class="entry-date">Sep — Dec 2025</span>
+            </div>
+            <p class="entry-org">Quantum Analytics NG</p>
+            <p class="entry-note">Excel, Google Sheets, data cleaning, validation and dashboards.</p>
+          </div>
+
+          <div class="entry">
+            <div class="entry-top">
+              <span class="entry-role">Global Financial Analyst Certification</span>
+              <span class="entry-date">Jun 2025</span>
+            </div>
+            <p class="entry-org">EduBridge Academy</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p class="section-sub">Based in Lagos, Nigeria. Email is the fastest way to reach me.</p>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:okoroaforoluchi32@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">okoroaforoluchi32@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/oluchiokoroafor96" target="_blank" rel="noopener">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">linkedin.com/in/oluchiokoroafor96</span>
+        </a>
+      </div>
+      <p class="contact-note">Based in Lagos, Nigeria.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span>Oluchi Okoroafor — Data Analyst</span>
+    <span>Lagos, Nigeria</span>
+  </div>
+</footer>
+
+</body>
+</html>
